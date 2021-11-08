@@ -6,3 +6,7 @@
 | Name of column 1 | Name of col 2 | **Name of col3** | Name of col 4 |
 
 
+# Adding an image to the repository
+![This is a bird](https://github.com/rramirezb1/test/blob/main/rufous-5111260_640.jpg)
+
+
