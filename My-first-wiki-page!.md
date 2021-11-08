@@ -9,4 +9,6 @@
 # Adding an image to the repository
 ![This is a bird](https://github.com/rramirezb1/test/blob/main/rufous-5111260_640.jpg)
 
+<img src="https://github.com/rramirezb1/test/blob/main/rufous-5111260_640.jpg" align="left" width="100" >
+
 
