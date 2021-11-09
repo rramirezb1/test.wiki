@@ -2,7 +2,7 @@
 1. [Adding a table to the Wiki page](#https://github.com/rramirezb1/test/wiki/My-first-wiki-page%21/_edit#adding-a-table-to-the-wiki-page)
 2. [Adding an image to the repository](#https://github.com/rramirezb1/test/wiki/My-first-wiki-page%21/_edit#adding-an-image-to-the-repository)
 3. [Adding links](#https://github.com/rramirezb1/test/wiki/My-first-wiki-page%21/_edit#adding-links)
-4. [Adding a video](#https://github.com/rramirezb1/test/wiki/My-first-wiki-page%21/_edit#adding-a-video)
+4. [Adding a video](#https://github.com/rramirezb1/test/wiki/My-first-wiki-page!#adding-a-video)
 
 
 ***
