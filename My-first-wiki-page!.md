@@ -13,6 +13,24 @@
 | Name of column 1 | Name of col 2 | Name of col3 | Name of col 4 |
 | Name of column 1 | Name of col 2 | **Name of col3** | Name of col 4 |
 
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+</table>
+
 ***
 # Adding an image to the repository
 ![This is a bird](https://github.com/rramirezb1/test/blob/main/rufous-5111260_640.jpg)
