@@ -3,7 +3,9 @@ This section will show you how to recover accidentally deleted photos from the S
 ### Prerequisites
 Start the Recuva app. Get a SD card with deleted information.
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. Open the app
+2. Select the SD card drive
+2. Click on Scan
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
